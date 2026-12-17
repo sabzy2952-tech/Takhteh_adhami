@@ -1,0 +1,10 @@
+{
+  "name": "تخته‌یار",
+  "description": "تختهٔ مجازی حرفه‌ای و فارسی برای تدریس ریاضی",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
